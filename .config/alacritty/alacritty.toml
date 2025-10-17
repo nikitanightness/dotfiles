@@ -1,0 +1,29 @@
+# renzee's Alacritty Configuration
+# Минимальная конфигурация для эмулятора терминала Alacritty
+
+[general]
+live_config_reload = true
+
+[env]
+TERM = "xterm-256color"
+
+[window]
+opacity = 0.75
+blur = true
+dynamic_title = true
+
+[scrolling]
+history = 50000
+
+[font]
+size = 15.0
+normal = { family = "Menlo", style = "Regular" }
+bold = { family = "Menlo", style = "Bold" }
+italic = { family = "Menlo", style = "Italic" }
+bold_italic = { family = "Menlo", style = "Bold Italic" }
+
+[colors]
+transparent_background_colors = true
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
